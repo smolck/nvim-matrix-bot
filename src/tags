@@ -5689,6 +5689,7 @@ design-improved	dev.txt	/*design-improved*
 design-maintain	dev.txt	/*design-maintain*
 design-not	dev.txt	/*design-not*
 design-speed-size	dev.txt	/*design-speed-size*
+detachable	gui.txt	/*detachable*
 dev	dev.txt	/*dev*
 dev-api	dev.txt	/*dev-api*
 dev-api-client	dev.txt	/*dev-api-client*
