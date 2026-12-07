@@ -2784,8 +2784,10 @@ $quote	vimeval.txt	/*$quote*
 :star	cmdline.txt	/*:star*
 :star-visual-range	cmdline.txt	/*:star-visual-range*
 :start	insert.txt	/*:start*
+:startg	insert.txt	/*:startg*
 :startgreplace	insert.txt	/*:startgreplace*
 :startinsert	insert.txt	/*:startinsert*
+:startr	insert.txt	/*:startr*
 :startreplace	insert.txt	/*:startreplace*
 :stj	tagsrch.txt	/*:stj*
 :stjump	tagsrch.txt	/*:stjump*
@@ -5929,6 +5931,7 @@ events	autocmd.txt	/*events*
 ex-cmd-index	index.txt	/*ex-cmd-index*
 ex-edit-index	index.txt	/*ex-edit-index*
 ex-flags	cmdline.txt	/*ex-flags*
+ex-text-input	insert.txt	/*ex-text-input*
 ex:	options.txt	/*ex:*
 example-init	nvim.txt	/*example-init*
 excalibur	repeat.txt	/*excalibur*
