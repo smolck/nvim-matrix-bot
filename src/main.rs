@@ -65,7 +65,10 @@ impl MatrixClient {
             .send_string(
                 &serde_json::json!({
                     "type": "m.login.password",
-                    "user": user,
+                    "identifier": {
+                        "type": "m.id.user",
+                        "user": user,
+                    },
                     "password": password,
                 })
                 .to_string(),
