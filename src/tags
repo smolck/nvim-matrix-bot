@@ -1627,6 +1627,8 @@ $quote	vimeval.txt	/*$quote*
 :Justify	usr_25.txt	/*:Justify*
 :Lfilter	quickfix.txt	/*:Lfilter*
 :Man	filetype.txt	/*:Man*
+:MatchDisable	plugins.txt	/*:MatchDisable*
+:MatchEnable	plugins.txt	/*:MatchEnable*
 :N	editing.txt	/*:N*
 :Next	editing.txt	/*:Next*
 :NoMatchParen	pi_paren.txt	/*:NoMatchParen*
@@ -3126,6 +3128,7 @@ $quote	vimeval.txt	/*$quote*
 <D-	intro.txt	/*<D-*
 <Del>	change.txt	/*<Del>*
 <Down>	motion.txt	/*<Down>*
+<Drop>	vim_diff.txt	/*<Drop>*
 <EOL>	intro.txt	/*<EOL>*
 <End>	motion.txt	/*<End>*
 <Enter>	intro.txt	/*<Enter>*
@@ -3134,6 +3137,7 @@ $quote	vimeval.txt	/*$quote*
 <Help>	helphelp.txt	/*<Help>*
 <Home>	motion.txt	/*<Home>*
 <Ignore>	intro.txt	/*<Ignore>*
+<Ins>	intro.txt	/*<Ins>*
 <Insert>	insert.txt	/*<Insert>*
 <Leader>	map.txt	/*<Leader>*
 <Left>	motion.txt	/*<Left>*
@@ -3596,6 +3600,7 @@ E154	helphelp.txt	/*E154*
 E1541	vi_diff.txt	/*E1541*
 E1542	options.txt	/*E1542*
 E1543	options.txt	/*E1543*
+E1544	options.txt	/*E1544*
 E1546	autocmd.txt	/*E1546*
 E1549	diff.txt	/*E1549*
 E155	sign.txt	/*E155*
@@ -4798,6 +4803,7 @@ ZR	editing.txt	/*ZR*
 ZZ	editing.txt	/*ZZ*
 [	index.txt	/*[*
 [#	motion.txt	/*[#*
+[%	plugins.txt	/*[%*
 ['	motion.txt	/*['*
 [(	motion.txt	/*[(*
 [++opt]	editing.txt	/*[++opt]*
@@ -4870,6 +4876,7 @@ ZZ	editing.txt	/*ZZ*
 \0	change.txt	/*\\0*
 ]	index.txt	/*]*
 ]#	motion.txt	/*]#*
+]%	plugins.txt	/*]%*
 ]'	motion.txt	/*]'*
 ])	motion.txt	/*])*
 ]/	motion.txt	/*]\/*
@@ -5120,6 +5127,9 @@ b:current_syntax-variable	syntax.txt	/*b:current_syntax-variable*
 b:editorconfig	plugins.txt	/*b:editorconfig*
 b:lf_shell_syntax	syntax.txt	/*b:lf_shell_syntax*
 b:man_default_sects	filetype.txt	/*b:man_default_sects*
+b:match_ignorecase	plugins.txt	/*b:match_ignorecase*
+b:match_skip	plugins.txt	/*b:match_skip*
+b:match_words	plugins.txt	/*b:match_words*
 b:rust_cargo_avoid_whole_workspace	ft_rust.txt	/*b:rust_cargo_avoid_whole_workspace*
 b:rust_cargo_check_all_features	ft_rust.txt	/*b:rust_cargo_check_all_features*
 b:rust_cargo_check_all_targets	ft_rust.txt	/*b:rust_cargo_check_all_targets*
@@ -5683,6 +5693,7 @@ deprecated-0.10	deprecated.txt	/*deprecated-0.10*
 deprecated-0.11	deprecated.txt	/*deprecated-0.11*
 deprecated-0.12	deprecated.txt	/*deprecated-0.12*
 deprecated-0.13	deprecated.txt	/*deprecated-0.13*
+deprecated-0.14	deprecated.txt	/*deprecated-0.14*
 deprecated-0.9	deprecated.txt	/*deprecated-0.9*
 deprecated.txt	deprecated.txt	/*deprecated.txt*
 design-documented	dev.txt	/*design-documented*
@@ -5752,6 +5763,7 @@ dev-tools-tui	dev_tools.txt	/*dev-tools-tui*
 dev-ui	dev.txt	/*dev-ui*
 dev-ui-events	dev_arch.txt	/*dev-ui-events*
 dev-ui-multigrid	dev.txt	/*dev-ui-multigrid*
+dev-ui-security	dev.txt	/*dev-ui-security*
 dev-vimpatch	dev_vimpatch.txt	/*dev-vimpatch*
 dev-vimpatch-diff	dev_vimpatch.txt	/*dev-vimpatch-diff*
 dev-vimpatch-doc	dev_vimpatch.txt	/*dev-vimpatch-doc*
@@ -5835,6 +5847,7 @@ dir-decorate	plugins.txt	/*dir-decorate*
 dir-disable	plugins.txt	/*dir-disable*
 dir-mappings	plugins.txt	/*dir-mappings*
 dir-render	plugins.txt	/*dir-render*
+dir.lua	plugins.txt	/*dir.lua*
 dis	motion.txt	/*dis*
 disable-menus	gui.txt	/*disable-menus*
 disable-mouse	vim_diff.txt	/*disable-mouse*
@@ -6260,6 +6273,9 @@ ft-gprof-plugin	filetype.txt	/*ft-gprof-plugin*
 ft-groff-syntax	syntax.txt	/*ft-groff-syntax*
 ft-gsp-syntax	syntax.txt	/*ft-gsp-syntax*
 ft-hare	filetype.txt	/*ft-hare*
+ft-hare-intro	ft_hare.txt	/*ft-hare-intro*
+ft-hare-plugin	ft_hare.txt	/*ft-hare-plugin*
+ft-haredoc-plugin	ft_hare.txt	/*ft-haredoc-plugin*
 ft-haskell-syntax	syntax.txt	/*ft-haskell-syntax*
 ft-help-omni	helphelp.txt	/*ft-help-omni*
 ft-html-indent	indent.txt	/*ft-html-indent*
@@ -6429,6 +6445,7 @@ fvwmrc	syntax.txt	/*fvwmrc*
 g	index.txt	/*g*
 g#	pattern.txt	/*g#*
 g$	motion.txt	/*g$*
+g%	plugins.txt	/*g%*
 g&	change.txt	/*g&*
 g'	motion.txt	/*g'*
 g'a	motion.txt	/*g'a*
@@ -6506,7 +6523,6 @@ g:gnat.Tags_Command	ft_ada.txt	/*g:gnat.Tags_Command*
 g:gzip_exec	pi_gzip.txt	/*g:gzip_exec*
 g:hare_recommended_style	ft_hare.txt	/*g:hare_recommended_style*
 g:hare_space_error	ft_hare.txt	/*g:hare_space_error*
-g:haredoc_search_depth	ft_hare.txt	/*g:haredoc_search_depth*
 g:health	health.txt	/*g:health*
 g:icalendar_folding	filetype.txt	/*g:icalendar_folding*
 g:lf_shell_syntax	syntax.txt	/*g:lf_shell_syntax*
@@ -6791,9 +6807,7 @@ g~~	change.txt	/*g~~*
 h	motion.txt	/*h*
 hardcopy	vim_diff.txt	/*hardcopy*
 hare	ft_hare.txt	/*hare*
-hare-intro	ft_hare.txt	/*hare-intro*
-hare-plugin	ft_hare.txt	/*hare-plugin*
-hare-settings	ft_hare.txt	/*hare-settings*
+hare.vim	ft_hare.txt	/*hare.vim*
 has()	vimfn.txt	/*has()*
 has-patch	vimfn.txt	/*has-patch*
 has-python	if_pyth.txt	/*has-python*
@@ -7375,6 +7389,7 @@ keypad-end	intro.txt	/*keypad-end*
 keypad-enter	intro.txt	/*keypad-enter*
 keypad-equal	intro.txt	/*keypad-equal*
 keypad-home	intro.txt	/*keypad-home*
+keypad-insert	intro.txt	/*keypad-insert*
 keypad-minus	intro.txt	/*keypad-minus*
 keypad-multiply	intro.txt	/*keypad-multiply*
 keypad-origin	intro.txt	/*keypad-origin*
@@ -8007,6 +8022,10 @@ matchdelete()	vimfn.txt	/*matchdelete()*
 matchend()	vimfn.txt	/*matchend()*
 matchfuzzy()	vimfn.txt	/*matchfuzzy()*
 matchfuzzypos()	vimfn.txt	/*matchfuzzypos()*
+matchit	plugins.txt	/*matchit*
+matchit-%	plugins.txt	/*matchit-%*
+matchit-config	plugins.txt	/*matchit-config*
+matchit-mappings	plugins.txt	/*matchit-mappings*
 matchlist()	vimfn.txt	/*matchlist()*
 matchparen	pi_paren.txt	/*matchparen*
 matchstr()	vimfn.txt	/*matchstr()*
@@ -8106,6 +8125,7 @@ motion.txt	motion.txt	/*motion.txt*
 mouse-hover	options.txt	/*mouse-hover*
 mouse-mode-table	gui.txt	/*mouse-mode-table*
 mouse-overview	gui.txt	/*mouse-overview*
+mouse-scroll-keys	index.txt	/*mouse-scroll-keys*
 mouse-swap-buttons	gui.txt	/*mouse-swap-buttons*
 mouse-using	gui.txt	/*mouse-using*
 mouse_col-variable	vvars.txt	/*mouse_col-variable*
@@ -8166,10 +8186,11 @@ news-0.11	news-0.11.txt	/*news-0.11*
 news-0.11.txt	news-0.11.txt	/*news-0.11.txt*
 news-0.12	news-0.12.txt	/*news-0.12*
 news-0.12.txt	news-0.12.txt	/*news-0.12.txt*
+news-0.13	news-0.13.txt	/*news-0.13*
+news-0.13.txt	news-0.13.txt	/*news-0.13.txt*
 news-0.9	news-0.9.txt	/*news-0.9*
 news-0.9.txt	news-0.9.txt	/*news-0.9.txt*
 news-breaking	news.txt	/*news-breaking*
-news-breaking-dev	news.txt	/*news-breaking-dev*
 news-changed	news.txt	/*news-changed*
 news-deprecations	news.txt	/*news-deprecations*
 news-features	news.txt	/*news-features*
@@ -8209,6 +8230,7 @@ nvim-missing	vim_diff.txt	/*nvim-missing*
 nvim-quickstart	nvim.txt	/*nvim-quickstart*
 nvim-removed	vim_diff.txt	/*nvim-removed*
 nvim-upstreamed	vim_diff.txt	/*nvim-upstreamed*
+nvim-vision	nvim.txt	/*nvim-vision*
 nvim.spellfile.Config	plugins.txt	/*nvim.spellfile.Config*
 nvim.txt	nvim.txt	/*nvim.txt*
 nvim_...()	vimfn.txt	/*nvim_...()*
@@ -8408,6 +8430,9 @@ nvim_win_text_height()	api.txt	/*nvim_win_text_height()*
 o	insert.txt	/*o*
 o_CTRL-V	motion.txt	/*o_CTRL-V*
 o_V	motion.txt	/*o_V*
+o_[%	plugins.txt	/*o_[%*
+o_]%	plugins.txt	/*o_]%*
+o_g%	plugins.txt	/*o_g%*
 o_gc	various.txt	/*o_gc*
 o_gc-default	various.txt	/*o_gc-default*
 o_object-select	motion.txt	/*o_object-select*
@@ -8730,6 +8755,7 @@ quotecommandquote	helphelp.txt	/*quotecommandquote*
 quoteplus	provider.txt	/*quoteplus*
 quotequote	change.txt	/*quotequote*
 quotestar	provider.txt	/*quotestar*
+quote~	vim_diff.txt	/*quote~*
 r	change.txt	/*r*
 raku-unicode	ft_raku.txt	/*raku-unicode*
 rand()	vimfn.txt	/*rand()*
@@ -9432,6 +9458,7 @@ termdebug_use_prompt	terminal.txt	/*termdebug_use_prompt*
 termdebug_variables_window	terminal.txt	/*termdebug_variables_window*
 termdebug_wide	terminal.txt	/*termdebug_wide*
 terminal	terminal.txt	/*terminal*
+terminal-colors	terminal.txt	/*terminal-colors*
 terminal-concepts	terminal.txt	/*terminal-concepts*
 terminal-config	terminal.txt	/*terminal-config*
 terminal-conpty	terminal.txt	/*terminal-conpty*
@@ -9584,6 +9611,7 @@ uganda	uganda.txt	/*uganda*
 uganda.txt	uganda.txt	/*uganda.txt*
 ui	api-ui-events.txt	/*ui*
 ui-cmdline	api-ui-events.txt	/*ui-cmdline*
+ui-event-connect	api-ui-events.txt	/*ui-event-connect*
 ui-event-grid_line	api-ui-events.txt	/*ui-event-grid_line*
 ui-event-highlight_set	api-ui-events.txt	/*ui-event-highlight_set*
 ui-event-hl_attr_define	api-ui-events.txt	/*ui-event-hl_attr_define*
@@ -10303,11 +10331,14 @@ v_U	change.txt	/*v_U*
 v_V	visual.txt	/*v_V*
 v_X	change.txt	/*v_X*
 v_Y	change.txt	/*v_Y*
+v_[%	plugins.txt	/*v_[%*
 v_[N	treesitter.txt	/*v_[N*
 v_[n	treesitter.txt	/*v_[n*
+v_]%	plugins.txt	/*v_]%*
 v_]N	treesitter.txt	/*v_]N*
 v_]n	treesitter.txt	/*v_]n*
 v_a	motion.txt	/*v_a*
+v_a%	plugins.txt	/*v_a%*
 v_a'	motion.txt	/*v_a'*
 v_a(	motion.txt	/*v_a(*
 v_a)	motion.txt	/*v_a)*
@@ -10343,6 +10374,7 @@ v_b_r	visual.txt	/*v_b_r*
 v_b_r_example	visual.txt	/*v_b_r_example*
 v_c	change.txt	/*v_c*
 v_d	change.txt	/*v_d*
+v_g%	plugins.txt	/*v_g%*
 v_g?	change.txt	/*v_g?*
 v_gF	editing.txt	/*v_gF*
 v_gJ	change.txt	/*v_gJ*
@@ -11173,6 +11205,7 @@ zg	spell.txt	/*zg*
 zh	scroll.txt	/*zh*
 zi	fold.txt	/*zi*
 zip	zip.txt	/*zip*
+zip-extensions	zip.txt	/*zip-extensions*
 zip-limitations	zip.txt	/*zip-limitations*
 zip-mappings	zip.txt	/*zip-mappings*
 zip.txt	zip.txt	/*zip.txt*
