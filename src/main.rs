@@ -290,7 +290,7 @@ impl MatrixClient {
         let mut buf: Vec<u8> = vec![];
         req.call()?
             .into_reader()
-            .take((10 * 1_024 * 1_024 * 10) + 1 as u64)
+            .take((1_024 * 1_024 * 10) + 1 as u64)
             .read_to_end(&mut buf)
             .expect("sync_once: Failure reading response into buffer");
         let response = String::from_utf8_lossy(&buf);

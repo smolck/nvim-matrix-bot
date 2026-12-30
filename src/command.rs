@@ -61,7 +61,7 @@ impl CommandParser {
                 }
                 "sandwich" => {
                     let args = args?;
-                    Some(Sandwich { to: args[0] })
+                    Some(Sandwich { to: args.first()? })
                 }
                 "gif" => {
                     let args = args?;
