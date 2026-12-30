@@ -90,7 +90,10 @@ impl MatrixClient {
             .post(&format!("{}/_matrix/media/v1/create", self.homeserver,))
             .set("Accept", "application/json")
             .set("Charset", "utf-8")
-            .query("access_token", self.access_token.as_ref().unwrap())
+            .set(
+                "Authorization",
+                &format!("Bearer {}", self.access_token.as_ref().unwrap()),
+            )
             .call()?;
 
         let mxc_uri = serde_json::from_str::<MxcUriCreateResponse>(&mxc_uri.into_string().unwrap())
@@ -110,7 +113,10 @@ impl MatrixClient {
                 self.homeserver, server_name, media_id,
             ))
             .query("filename", "nvim-bot-gif.gif")
-            .query("access_token", self.access_token.as_ref().unwrap())
+            .set(
+                "Authorization",
+                &format!("Bearer {}", self.access_token.as_ref().unwrap()),
+            )
             .set("Content-Type", "application/octet-stream")
             .send(reader)?;
 
@@ -194,7 +200,10 @@ impl MatrixClient {
             .set("Accept", "application/json")
             .set("Content-Type", "application/json")
             .set("Charset", "utf-8")
-            .query("access_token", self.access_token.as_ref().unwrap())
+            .set(
+                "Authorization",
+                &format!("Bearer {}", self.access_token.as_ref().unwrap()),
+            )
             .send_string(&json)?
             .into_string()?;
 
@@ -239,7 +248,10 @@ impl MatrixClient {
             .set("Accept", "application/json")
             .set("Content-Type", "application/json")
             .set("Charset", "utf-8")
-            .query("access_token", self.access_token.as_ref().unwrap())
+            .set(
+                "Authorization",
+                &format!("Bearer {}", self.access_token.as_ref().unwrap()),
+            )
             .send_string(&json)?
             .into_string()?;
 
@@ -257,7 +269,10 @@ impl MatrixClient {
             .set("Accept", "application/json")
             .set("Content-Type", "application/json")
             .set("Charset", "utf-8")
-            .query("access_token", self.access_token.as_ref().unwrap())
+            .set(
+                "Authorization",
+                &format!("Bearer {}", self.access_token.as_ref().unwrap()),
+            )
             .query("timeout", "10000");
 
         if let Some(filter) = filter {
