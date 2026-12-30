@@ -1,39 +1,43 @@
+# Thank you Chat for this lmfao
 name: update tags file
 
 on:
   schedule:
-    - cron:  '0 7 * * 1'
+    - cron: '0 7 * * 1'
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
-  build:
+  update-tags:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - name: Install pre-reqs for building nvim
-        run: sudo apt-get install ninja-build gettext libtool libtool-bin autoconf automake cmake g++ pkg-config unzip curl doxygen
-
-      - name: Check out neovim repo
-        uses: actions/checkout@v4
-        with:
-          repository: neovim/neovim
-          path: './neovim'
-
-      - name: Build nvim and update tags file
+      - name: Download Neovim nightly tags
         run: |
-          cd ./neovim
-          make nvim
+          curl -fL --retry 3 \
+            https://github.com/neovim/neovim/releases/download/nightly/nvim-linux-x86_64.tar.gz \
+            -o nvim.tar.gz
 
-          mv build/runtime/doc/tags ../src/tags
+          tar -xOzf nvim.tar.gz \
+            nvim-linux-x86_64/share/nvim/runtime/doc/tags \
+            > src/tags
 
-          cd ../
-          git config user.name "GitHub Actions"
+          test -s src/tags
+
+      - name: Commit and push changes
+        run: |
+          if git diff --quiet -- src/tags; then
+            echo "Tags are already up to date"
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
           git add src/tags
           git commit -m "update tags file"
-
-      - name: Push changes # push the output folder to your repo
-        uses: ad-m/github-push-action@master
-        with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
+          git push
